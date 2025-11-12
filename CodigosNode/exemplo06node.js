@@ -1,0 +1,6 @@
+console.log("======== Dados Cadastrais =======")
+console.log("Nome: Giovany Piveta")
+console.log("Acessou app: Minecraft.exe")
+console.log("E-mail: pivetagiovany@gmail.com")
+console.log("Linkedin: www.linkedin.com/giovany-piveta")
+console.log("Github: www.github.com/GYOPIVA")

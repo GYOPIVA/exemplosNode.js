@@ -1,0 +1,7 @@
+Log do dia: o usuário acessou o sistema: Wed Nov 12 2025 19:34:06 GMT-0300 (Horário Padrão de Brasília)
+======== Dados Cadastrais =======,
+Nome: Giovany Piveta,
+Acessou app: Minecraft.exe,
+E-mail: pivetagiovany@gmail.com,
+Linkedin: www.linkedin.com/giovany-piveta,
+Github: www.github.com/GYOPIVA
